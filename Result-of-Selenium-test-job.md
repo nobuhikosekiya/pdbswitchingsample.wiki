@@ -1,0 +1,3 @@
+<div>
+<span><div><img src="https://github.com/nobuhikosekiya/pdbswitchingsample/wiki/images_seleniumresult/Image.png" type="image/png" style="height: auto;"/></div><div><br/></div><div><br/></div><div><hr/></div><div>Click 'Tests' icon to see the Selenium junit test results.</div><div><img src="https://github.com/nobuhikosekiya/pdbswitchingsample/wiki/images_seleniumresult/Image [1].png" type="image/png" style="height: auto;"/></div><div><br/></div><div><hr/></div><div>Download the build artifact &quot;testPdbswitchingsample.png&quot; and see the browser capture.</div><div><img src="https://github.com/nobuhikosekiya/pdbswitchingsample/wiki/images_seleniumresult/Image [2].png" type="image/png"/></div><div><br/></div><div><br/></div></span>
+</div>
